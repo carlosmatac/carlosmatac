@@ -1,81 +1,52 @@
-# 👋 Hi, I'm Carlos
+<a href="https://www.carlosmatac.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Hello, I'm Carlos. I'm kind of a software engineer. But I also like designing cool stuff.">
+  </picture>
+</a>
 
-I build software and I like to understand **why** it’s being built.
+<br>
 
-Background in **Computer Engineering & Business Administration**, currently working as a **Data Architect at Nfq (Madrid)**, a consultory focused in banking, real estate and insurance.
+**Half of my work is deciding how something should look. The other half is building it so it does.**
 
-I’m especially interested in:
-- data
-- enterprise business intelligence platforms
-- distributed systems
-- performance & concurrency
-- system design beyond the whiteboard
-- the intersection between engineering and real-world constraints (business, operations, users)
+I'm a data engineer at NFQ in Madrid, and a partner at [algoreto](https://www.algoreto.com/), the studio where I direct and build websites, brands and AI film. Before that I wrote C++ for mission systems at HAT.tec in Munich.
 
----
+<a href="https://www.carlosmatac.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" height="38" alt="carlosmatac.com"></picture></a>
+<a href="https://www.linkedin.com/in/carlos-mata-carrillo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="38" alt="LinkedIn"></picture></a>
+<a href="https://x.com/carlosmatacar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-x-dark.svg"><img src="assets/btn-x-light.svg" height="38" alt="X"></picture></a>
+<a href="https://www.algoreto.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-algoreto-dark.svg"><img src="assets/btn-algoreto-light.svg" height="38" alt="algoreto"></picture></a>
 
-## 🧠 What I work on
+## Recent work
 
-At **HAT.tec**, I’ve been involved in:
-- designing and developing **C++ systems** with strong reliability requirements  
-- building **interfaces and GUIs** for mission-critical environments  
-- integrating **external systems and APIs** into complex mission platforms  
-- owning features end-to-end: from architecture and implementation to documentation and handover  
+<p align="center">
+  <a href="https://www.carlosmatac.com/work/algoreto"><img src="assets/work-algoreto.svg" width="410" alt="algoreto: launch videos for startups, and the websites and brands that go with them"></a>
+  <a href="https://www.carlosmatac.com/work/andres-mata-arquitectura"><img src="assets/work-andres-mata.svg" width="410" alt="Andrés Mata Arquitectura: the website and film of an architecture studio in Granada"></a>
+  <a href="https://www.carlosmatac.com/work/diego-prados"><img src="assets/work-diego-prados.svg" width="410" alt="Diego Prados: a personal website drawn in pencil"></a>
+  <a href="https://www.carlosmatac.com/work/aksum"><img src="assets/work-aksum.svg" width="410" alt="Aksum: an internal knowledge platform, February to September 2026"></a>
+</p>
 
-Some of this work has been **deployed and tested in real operational environments**, which taught me a lot about responsibility, clarity, and designing for failure.
+## How I got here
 
----
+<a href="https://www.carlosmatac.com/journey"><img src="assets/journey.svg" width="100%" alt="My journey: St. Louis, Granada, Brno, Munich and Madrid"></a>
 
-## 🛠️ Tech stack
+## What I build with
 
-**Languages**
-- C++ (main)
-- Python
-- C
-- Java
-- TypeScript
+**Data** Python, SQL, dbt, Snowflake, Databricks<br>
+**Web** TypeScript, React, Next.js, Node.js, Supabase, three.js<br>
+**Systems** C++, multithreading, distributed systems
 
-**Concepts & Tools**
-- distributed architectures
-- multithreading & concurrency
-- system integration
-- APIs & protocols
-- Git, code reviews, documentation
-- Linux environments
+<details>
+<summary><b>Wait, how is this README moving?</b></summary>
+<br>
 
-(Always happy to go deeper than buzzwords.)
+GitHub shows README images as plain `<img>` tags: no JavaScript, no hover, no web fonts. So every picture here is a single SVG animated with CSS.
 
----
+- **Me, looking around:** 36 cut-out frames of my head in one sprite, stepped at 24 fps. The body is a still that never moves.
+- **The text:** shaped with HarfBuzz and turned into outlines, so it looks the same everywhere. Each letter has its own delay.
+- **The pencil drawings:** the same drawing a few times over, shown in turn at 6 fps. That is line boil.
+- **The map:** 50 m Natural Earth land sampled as dots, with the logo following an `offset-path`.
+- **Your settings:** the hero changes with GitHub's light and dark theme, and everything stays still if you ask for reduced motion.
 
-## 🌍 International experience
+It all comes out of [one Python script](build/build.py). My portfolio's code is [open too](https://github.com/carlosmatac/carlos-portfolio).
 
-- Internship and work experience in **Munich, Germany**
-- Erasmus in **Czech Republic**
-- SICUE program at **Universidad Politécnica de Madrid**
-- Academic background from **Universidad de Granada**
-
-Working across countries and teams taught me how important communication is when things get complex.
-
----
-
-## 🚀 Personal projects
-
-I enjoy building things outside of work, especially when they combine **engineering + product thinking**.
-
-Some highlights:
-- **FlySmart** – a basic flight price comparison platform (Skyscanner-style), built using scraped data and the Amadeus API  
-- **BeerSp** – a full-stack social platform project focused on architecture, data modeling and software engineering best practices  
-
-(Repos pinned below ⬇️)
-
----
-
-## 📫 Let’s talk
-
-I’m always open to:
-- interesting technical discussions  
-- learning from people who know more than me  
-- collaborating on side projects  
-
-Feel free to reach out or explore the repos below.
-
+</details>
